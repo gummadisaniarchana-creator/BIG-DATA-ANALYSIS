@@ -26,8 +26,12 @@ and manage the project files.
  INSIGHTS:
 
 1.Movies and TV Shows were analyzed using PySpark.
+
 2.India and USA have more content entries.
+
 3.Different ratings like TV-MA and PG-13 are present.
+
 4.Release years show content distribution over time.
+
 5.PySpark successfully handled data processing and analysis.
 
